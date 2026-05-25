@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754837527863",
+    "project_id": "haiza-closet",
+    "storage_bucket": "haiza-closet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754837527863:android:04f59b5f6ccb05b0acceb2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcTqubLhg0IYdAm26nzVQjJFq-M0dcRrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
